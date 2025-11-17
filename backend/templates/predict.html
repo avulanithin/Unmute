@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Prediction Result</h1>
+        {% if result_message %}
+          <p class="result">{{ result_message }}</p>
+        {% else %}
+          <p class="muted">No prediction submitted yet. Use the button on the home page.</p>
+        {% endif %}
+        <a class="btn btn-secondary" href="{{ url_for('index') }}">Back to Home</a>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Unmute Prototype</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Unmute Prototype</h1>
+        <p class="muted">A minimal Flask UI for Phase 1. Click the button to call the dummy prediction.</p>
+        <form method="post" action="{{ url_for('predict_ui') }}">
+          <button class="btn" type="submit">Run Dummy Predict</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
